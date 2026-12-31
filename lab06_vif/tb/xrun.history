@@ -1,0 +1,2 @@
+#e1(14Oct2026:12:29:45): source ./xcelium.d/env.d/env.history.14Oct2026_12_29_45
+s1(14Oct2026:12:29:45):  xrun -clean -f run.f +UVM_TESTNAME=yapp_012_test -gui -access rwc 

@@ -1,0 +1,2 @@
+#e1(28Oct2026:10:54:43): source ./xcelium.d/env.d/env.history.28Oct2026_10_54_43
+s1(28Oct2026:10:54:43):  xrun -clean -f run.f +UVM_TESTNAME=simple_mcseq_test -coverage all -covoverwrite 

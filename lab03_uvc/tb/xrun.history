@@ -1,0 +1,4 @@
+#e1(08Oct2026:06:21:44): source ./xcelium.d/env.d/env.history.08Oct2026_06_21_44
+s1(08Oct2026:06:21:44):  xrun -f run.f 
+#e2(08Oct2026:06:58:01): source ./xcelium.d/env.d/env.history.08Oct2026_06_58_01
+s2(08Oct2026:06:58:01):  xrun -f run.f 

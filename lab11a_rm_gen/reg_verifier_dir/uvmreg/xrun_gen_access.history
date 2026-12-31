@@ -1,0 +1,2 @@
+#e1(29Oct2026:16:27:53): source ./xcelium.d/env.d/env.history.29Oct2026_16_27_53
+s1(29Oct2026:16:27:53):  xrun -uvmhome default +uvm_set_config_string=*,uvm_reg_generate_access_file_seq::file_name,access_file ./cdns_uvmreg_utils_pkg.sv ./yapp_router_regs_rdb.sv ./quicktest.sv -log xrun_gen_access.log +UVM_TESTNAME=access_test 

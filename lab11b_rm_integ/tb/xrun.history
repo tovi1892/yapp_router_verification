@@ -1,0 +1,26 @@
+#e1(01Nov2026:12:08:33): source ./xcelium.d/env.d/env.history.01Nov2026_12_08_33
+s1(01Nov2026:12:08:33):  xrun -f run.f +UVM_TESTNAME=reg_access_test -access rwc 
+#e2(01Nov2026:12:14:10): source ./xcelium.d/env.d/env.history.01Nov2026_12_14_10
+s2(01Nov2026:12:14:10):  xrun -f run.f +UVM_TESTNAME=reg_access_test -access rwc 
+#e3(01Nov2026:12:28:24): source ./xcelium.d/env.d/env.history.01Nov2026_12_28_24
+s3(01Nov2026:12:28:24):  xrun -f run.f +UVM_TESTNAME=reg_access_test -access rwc 
+#e4(01Nov2026:12:28:44): source ./xcelium.d/env.d/env.history.01Nov2026_12_28_44
+s4(01Nov2026:12:28:44):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e5(01Nov2026:12:34:23): source ./xcelium.d/env.d/env.history.01Nov2026_12_34_23
+s5(01Nov2026:12:34:23):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e6(01Nov2026:12:44:55): source ./xcelium.d/env.d/env.history.01Nov2026_12_44_55
+s6(01Nov2026:12:44:55):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e7(01Nov2026:13:00:42): source ./xcelium.d/env.d/env.history.01Nov2026_13_00_42
+s7(01Nov2026:13:00:42):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e8(01Nov2026:13:07:23): source ./xcelium.d/env.d/env.history.01Nov2026_13_07_23
+s8(01Nov2026:13:07:23):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e9(02Nov2026:10:59:12): source ./xcelium.d/env.d/env.history.02Nov2026_10_59_12
+s9(02Nov2026:10:59:12):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e10(02Nov2026:11:00:28): source ./xcelium.d/env.d/env.history.02Nov2026_11_00_28
+s10(02Nov2026:11:00:28):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e11(02Nov2026:11:03:23): source ./xcelium.d/env.d/env.history.02Nov2026_11_03_23
+s11(02Nov2026:11:03:23):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e12(02Nov2026:12:12:06): source ./xcelium.d/env.d/env.history.02Nov2026_12_12_06
+s12(02Nov2026:12:12:06):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 
+#e13(02Nov2026:12:13:21): source ./xcelium.d/env.d/env.history.02Nov2026_12_13_21
+s13(02Nov2026:12:13:21):  xrun -f run.f +UVM_TESTNAME=reg_function_test -access rwc 

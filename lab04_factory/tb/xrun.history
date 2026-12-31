@@ -1,0 +1,12 @@
+#e1(08Oct2026:06:21:44): source ./xcelium.d/env.d/env.history.08Oct2026_06_21_44
+s1(08Oct2026:06:21:44):  xrun -f run.f 
+#e2(08Oct2026:06:58:01): source ./xcelium.d/env.d/env.history.08Oct2026_06_58_01
+s2(08Oct2026:06:58:01):  xrun -f run.f 
+#e3(11Oct2026:19:10:09): source ./xcelium.d/env.d/env.history.11Oct2026_19_10_09
+s3(11Oct2026:19:10:09):  xrun -f run.f 
+#e4(11Oct2026:19:21:15): source ./xcelium.d/env.d/env.history.11Oct2026_19_21_15
+s4(11Oct2026:19:21:15):  xrun -f run.f +UVM_TESTNAME=short_packet_test 
+#e5(11Oct2026:19:26:21): source ./xcelium.d/env.d/env.history.11Oct2026_19_26_21
+s5(11Oct2026:19:26:21):  xrun -f run.f +UVM_TESTNAME=short_packet_test 
+#e6(12Oct2026:06:21:15): source ./xcelium.d/env.d/env.history.12Oct2026_06_21_15
+s6(12Oct2026:06:21:15):  xrun -f run.f +UVM_TESTNAME=set_config_test 

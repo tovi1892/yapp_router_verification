@@ -1,0 +1,2 @@
+#e1(18Oct2026:11:21:21): source ./xcelium.d/env.d/env.history.18Oct2026_11_21_21
+s1(18Oct2026:11:21:21):  xrun -clean -f run.f +UVM_TESTNAME=simple_mcseq_test 
